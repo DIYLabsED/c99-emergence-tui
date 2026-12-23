@@ -39,18 +39,18 @@ typedef struct{
 
 static const LyricLine LYRICS[] = {
 	{6.02, "Well you were laid in verse", COL1},
-	{10.65, "living on a promised word", COL1},
-	{14.29, "well i am the rose you relinquished", COL1},
-	{18.29, "AGAIN", COL1},
-	{22.09, "YOU AND I ARE DOWN HEADFIRST", COL1},
+	{10.65, "Living on a promised word", COL1},
+	{14.29, "Well, I am the rose you relinquished", COL1},
+	{18.29, "again", COL1},
+	{22.09, "You and I are down headfirst", COL1},
 	{25.93, "In another world I heard", COL1},
 	{29.81, "Well I have a feeling we're close", COL1},
 	{33.05, "To the end", COL1},
 	{36.01, "", COL1},
 	{38.13, "So", COL1},
 	{39.25, "Come on, come on", COL1},
-	{44.05, "Out from underneath who you were", COL1},
-	{54.53, "Come on, come on, now", COL1},
+	{44.05, "Out from underneath, who you were", COL1},
+	{54.53, "Come on, come on now", COL1},
 	{59.69, "You know that it's time to emerge", COL1},
 	{68.05, "", COL1},
 	{68.85, "Go ahead and wrap your arms around me", COL2},
@@ -69,16 +69,16 @@ static const LyricLine LYRICS[] = {
 	{98.32, "", FG_YELLOW},
 	{99.36, "Are you carbide on my nano", COL3},
 	{101.08, "Red glass on my lightbulb", COL3},
-	{103.16, "Dark light on my cold chest", COL3},
-	{104.76, "Sapphire in my white gold", COL3},
+	{103.16, "Dark light on my culture", COL3},
+	{104.76, "Sapphire on my white gold", COL3},
 	{106.76, "Burst out of my chest and", COL3},
 	{108.64, "Hide out in the vents", COL3},
 	{110.36, "My blood beats so alive", COL3},
-	{112.00, "Might bite right through your lungs", COL3},
+	{112.00, "Might bite right through your lens", COL3},
 	{113.80, "It's midnight in my mind's eye", COL3},
 	{116.24, "Drowning out the daylight", COL3},
 	{118.28, "Godspeed to my enemies", COL3},
-	{120.00, "Who've been asking for that callsign", COL3},
+	{120.00, "Who've been askin' for that call-sign", COL3},
 	{122.00, "You know the behavior", COL3},
 	{123.76, "Canines of the savior", COL3},
 	{126.00, "Glory to the legion", COL3},
@@ -97,18 +97,18 @@ static const LyricLine LYRICS[] = {
 	{156.88, "Arms around me", COL2},
 	{158.16, "Arms around me, yeah", COL2},
 	{159.28, "", FG_YELLOW},
-	{159.86, "I've got solar flares for your death guns", COL3},
+	{159.86, "I've got solar flares for your dead Gods", COL3},
 	{161.98, "Space dust for your fuel rods", COL3},
 	{163.98, "Dark days for your solstice", COL3},
 	{165.66, "Dancing through the depths of", COL3},
-	{167.70, "Hellfire from the winds that", COL3},
+	{167.70, "Hellfire, on the winds that", COL3},
 	{169.50, "Started from within", COL3},
 	{171.14, "My blood beats so alive", COL3},
 	{173.02, "Might tear right right through my skin, so", COL3},
 	{175.50, "Tell me what you meant by", COL3},
-	{177.14, "Living past your half-life", COL3},
+	{177.14, "\"Living past your half-life\"", COL3},
 	{179.10, "In lockstep with the universe", COL3},
-	{180.90, "And you're well past the afterlife", COL3},
+	{180.90, "And you're well-versed in the afterlife", COL3},
 	{182.86, "You know that I'm", COL3},
 	{184.42, "Sanctified by what's below", COL3},
 	{186.42, "No matter what you do", COL3},
@@ -209,8 +209,8 @@ char shade(float v) {
     if (v > 0.85f) return '#';
     if (v > 0.60f) return '+';
     if (v > 0.35f) return '*';
-    if (v > 0.15f) return '.';
-    return ' ';
+    if (v > 0.15f) return ',';
+    return '.';
 
 }
 
