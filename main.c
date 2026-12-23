@@ -14,7 +14,7 @@
 #define COLS 100
 #define ROWS 40
 #define WF_COLS 100
-#define WF_ROWS 24
+#define WF_ROWS 25
 #define FFT_N 2048
 #define SR 48000
 #define WAV_PATH "song.wav"
@@ -287,7 +287,7 @@ int main(void){
 
 		printf("\x1b[H");
 
-		for(int r = 0; r < 12; r++){
+		for(int r = 0; r < 11; r++){
 
 			if(r == 2) printf("\x1b[38;5;%dm  星辰 - STARDUST INFINITY SV1 // EMERGENCE [%.1fs]\x1b[0m\x1b[K\n", FG_GREEN, t);
 			else if (r == 6) printf("\x1b[1;38;5;%dm  > %s\x1b[0m\x1b[K\n", current_lyric_col(t), current_lyric(t));
@@ -297,7 +297,7 @@ int main(void){
 
 		for(int r = 0; r < WF_ROWS; r++){
 
-			printf("\x1b[%d;1H", 13 + r);
+			printf("\x1b[%d;1H", 12 + r);
 
 			for(int c = 0; c < WF_COLS; c++){
 				float v = wf[r][c];
@@ -307,7 +307,7 @@ int main(void){
 
 		}
 
-		printf("\x1b[%d;1H\x1b[38;5;%dm\nTuned by DIY Labs // Transcription by nicklemore // Original song by Sleep Token\nThanks to Schokoi and Yoyo for support <3\nSVP and code for this visualization linked in the description\x1b[0m\x1b[K", 13 + WF_ROWS, FG_GRAY);
+		printf("\x1b[%d;1H\x1b[38;5;%dm\nTuned by DIY Labs // Transcription by nicklemore // Original song by Sleep Token\nThanks to Schokoi and Yoyo for support <3\nSVP and code for this visualization linked in the description\x1b[0m\x1b[K", 12 + WF_ROWS, FG_GRAY);
 
 		fflush(stdout);
 		nanosleep(&slp, NULL);
